@@ -1,9 +1,9 @@
 {
     "cidade_nome": "Belo Horizonte",
-    "temperatura": 32.12,
-    "sensacao_termica": 32.27,
-    "humidade": 39,
+    "temperatura": 32.45,
+    "sensacao_termica": 31.34,
+    "humidade": 30,
     "descricao_clima": "Céu limpo",
     "icone_clima": "01d",
-    "ultima_atualizacao": "25/12/2026 14:32:38"
+    "ultima_atualizacao": "25/12/2026 20:06:55"
 }
